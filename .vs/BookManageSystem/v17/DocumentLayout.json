@@ -1,0 +1,1017 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\service\\commentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:service\\commentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\formbookmanage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:formbookmanage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\formuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:formuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|c:\\users\\lyc22\\desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\bookmanagesystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\formlogin2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:formlogin2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\formlogin2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:formlogin2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\formbookmanage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:formbookmanage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\formmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:formmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\mysqlhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:mysqlhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\formborrowbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:formborrowbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\formaddbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:formaddbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\formaddbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:formaddbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\formmodifyuserpwd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:formmodifyuserpwd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\formmodifyuserpwd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:formmodifyuserpwd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\service\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:service\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\formresiger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:formresiger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\dao\\userdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:dao\\userdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\formresiger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:formresiger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\entity\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:entity\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\formuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:formuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\formuser.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:formuser.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\formmanager.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:formmanager.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\properties\\resources.resx||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:properties\\resources.resx||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\formmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:formmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\images\\1.jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:images\\1.jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\service\\feedbackservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:service\\feedbackservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\globaldata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:globaldata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\formuserinfomanage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:formuserinfomanage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\formshowborrowinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:formshowborrowinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\formmodifyadminpwd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:formmodifyadminpwd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\formfeedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:formfeedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\formcomment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:formcomment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\formshowfeedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:formshowfeedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\dao\\feedbackdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:dao\\feedbackdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\formshowborrowinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:formshowborrowinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\service\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:service\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\allforms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:allforms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\formshowcommet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:formshowcommet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\formfeedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:formfeedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\entity\\feedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:entity\\feedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\formshowusercomment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:formshowusercomment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\dao\\commentdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:dao\\commentdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\service\\borrowinfoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:service\\borrowinfoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\formcomment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:formcomment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\dao\\bookdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:dao\\bookdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\service\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:service\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\dao\\borrowinfodao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:dao\\borrowinfodao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\dao\\admindao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:dao\\admindao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\entity\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:entity\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\formuserinfomanage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:formuserinfomanage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\entity\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:entity\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\entity\\borrowinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:entity\\borrowinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\formborrowbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:formborrowbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\formbookmanage.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:formbookmanage.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\formmodifyadminpwd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:formmodifyadminpwd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\entity\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:entity\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\formresiger.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:formresiger.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{DF8B62E8-868F-43AA-802D-93F32C630AE8}|BookManageSystem.csproj|solutionrelative:form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 72,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 736,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormUser.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormUser.cs",
+              "RelativeDocumentMoniker": "FormUser.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormUser.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "FormUser.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T06:38:12.424Z",
+              "IsPinned": true,
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Formmanager.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\Formmanager.cs",
+              "RelativeDocumentMoniker": "Formmanager.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\Formmanager.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "Formmanager.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-11T08:11:54.017Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormLogin2.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormLogin2.cs",
+              "RelativeDocumentMoniker": "FormLogin2.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormLogin2.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "FormLogin2.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T02:29:46.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T03:07:53.637Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormBookManage.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormBookManage.cs",
+              "RelativeDocumentMoniker": "FormBookManage.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormBookManage.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "FormBookManage.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-11T09:15:09.808Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormBookManage.cs",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormBookManage.cs",
+              "RelativeDocumentMoniker": "FormBookManage.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormBookManage.cs",
+              "RelativeToolTip": "FormBookManage.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwDIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T02:17:43.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CommentService.cs",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\service\\CommentService.cs",
+              "RelativeDocumentMoniker": "service\\CommentService.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\service\\CommentService.cs",
+              "RelativeToolTip": "service\\CommentService.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAiwCsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T02:16:58.97Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormLogin2.cs",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormLogin2.cs",
+              "RelativeDocumentMoniker": "FormLogin2.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormLogin2.cs",
+              "RelativeToolTip": "FormLogin2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAArwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T02:30:28.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MySqlHelper.cs",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\MySqlHelper.cs",
+              "RelativeDocumentMoniker": "MySqlHelper.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\MySqlHelper.cs",
+              "RelativeToolTip": "MySqlHelper.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAIAxwI4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T07:28:10.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FormBorrowBook.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormBorrowBook.cs",
+              "RelativeDocumentMoniker": "FormBorrowBook.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormBorrowBook.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "FormBorrowBook.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-11T10:27:18.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FormAddBook.cs",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormAddBook.cs",
+              "RelativeDocumentMoniker": "FormAddBook.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormAddBook.cs",
+              "RelativeToolTip": "FormAddBook.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAASwFEAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T09:46:10.026Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FormAddBook.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormAddBook.cs",
+              "RelativeDocumentMoniker": "FormAddBook.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormAddBook.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "FormAddBook.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T09:44:33.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FormModifyUserPwd.cs",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormModifyUserPwd.cs",
+              "RelativeDocumentMoniker": "FormModifyUserPwd.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormModifyUserPwd.cs",
+              "RelativeToolTip": "FormModifyUserPwd.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAADgvzQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T08:49:37.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FormModifyUserPwd.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormModifyUserPwd.cs",
+              "RelativeDocumentMoniker": "FormModifyUserPwd.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormModifyUserPwd.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "FormModifyUserPwd.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T08:47:57.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AdminService.cs",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\service\\AdminService.cs",
+              "RelativeDocumentMoniker": "service\\AdminService.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\service\\AdminService.cs",
+              "RelativeToolTip": "service\\AdminService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T03:45:47.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FormResiger.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormResiger.cs",
+              "RelativeDocumentMoniker": "FormResiger.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormResiger.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "FormResiger.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T07:42:02.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UserDao.cs",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\Dao\\UserDao.cs",
+              "RelativeDocumentMoniker": "Dao\\UserDao.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\Dao\\UserDao.cs",
+              "RelativeToolTip": "Dao\\UserDao.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAnwE0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T09:30:35.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAArwGUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-13T02:01:34.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\entity\\User.cs",
+              "RelativeDocumentMoniker": "entity\\User.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\entity\\User.cs",
+              "RelativeToolTip": "entity\\User.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAApwBYAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T00:57:18.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FormResiger.cs",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormResiger.cs",
+              "RelativeDocumentMoniker": "FormResiger.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormResiger.cs",
+              "RelativeToolTip": "FormResiger.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAjwEEAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T07:57:30.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FormUser.cs",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormUser.cs",
+              "RelativeDocumentMoniker": "FormUser.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormUser.cs",
+              "RelativeToolTip": "FormUser.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAjwFkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T06:45:18.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Resources.resx",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\Properties\\Resources.resx",
+              "RelativeDocumentMoniker": "Properties\\Resources.resx",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\Properties\\Resources.resx",
+              "RelativeToolTip": "Properties\\Resources.resx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-07-12T03:06:22.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FormUser.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormUser.Designer.cs",
+              "RelativeDocumentMoniker": "FormUser.Designer.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormUser.Designer.cs",
+              "RelativeToolTip": "FormUser.Designer.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAnwEEAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T06:36:14.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Formmanager.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\Formmanager.Designer.cs",
+              "RelativeDocumentMoniker": "Formmanager.Designer.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\Formmanager.Designer.cs",
+              "RelativeToolTip": "Formmanager.Designer.cs",
+              "ViewState": "AgIAANYAAAAAAAAAAAAnwOkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T08:03:58.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "1.jpg",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\Images\\1.jpg",
+              "RelativeDocumentMoniker": "Images\\1.jpg",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\Images\\1.jpg",
+              "RelativeToolTip": "Images\\1.jpg",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-07-13T02:13:28.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Formmanager.cs",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\Formmanager.cs",
+              "RelativeDocumentMoniker": "Formmanager.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\Formmanager.cs",
+              "RelativeToolTip": "Formmanager.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAWwCoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-13T03:20:14.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\App.config",
+              "RelativeDocumentMoniker": "App.config",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\App.config",
+              "RelativeToolTip": "App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-07-09T03:48:16.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "FeedBackService.cs",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\service\\FeedBackService.cs",
+              "RelativeDocumentMoniker": "service\\FeedBackService.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\service\\FeedBackService.cs",
+              "RelativeToolTip": "service\\FeedBackService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T09:54:10.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "GlobalData.cs",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\GlobalData.cs",
+              "RelativeDocumentMoniker": "GlobalData.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\GlobalData.cs",
+              "RelativeToolTip": "GlobalData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T07:30:20.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "FormUserInfoManage.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormUserInfoManage.cs",
+              "RelativeDocumentMoniker": "FormUserInfoManage.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormUserInfoManage.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "FormUserInfoManage.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-11T08:50:09.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "FormShowBorrowInfo.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormShowBorrowInfo.cs",
+              "RelativeDocumentMoniker": "FormShowBorrowInfo.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormShowBorrowInfo.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "FormShowBorrowInfo.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-13T01:41:43.306Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "FormModifyAdminPwd.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormModifyAdminPwd.cs",
+              "RelativeDocumentMoniker": "FormModifyAdminPwd.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormModifyAdminPwd.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "FormModifyAdminPwd.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T08:37:38.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "FormFeedBack.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormFeedBack.cs",
+              "RelativeDocumentMoniker": "FormFeedBack.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormFeedBack.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "FormFeedBack.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-13T01:56:42.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "FormComment.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormComment.cs",
+              "RelativeDocumentMoniker": "FormComment.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormComment.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "FormComment.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T09:38:39.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "FormShowFeedBack.cs",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormShowFeedBack.cs",
+              "RelativeDocumentMoniker": "FormShowFeedBack.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormShowFeedBack.cs",
+              "RelativeToolTip": "FormShowFeedBack.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAlwFgAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T10:12:14.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "FeedBackDao.cs",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\Dao\\FeedBackDao.cs",
+              "RelativeDocumentMoniker": "Dao\\FeedBackDao.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\Dao\\FeedBackDao.cs",
+              "RelativeToolTip": "Dao\\FeedBackDao.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwCkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T09:53:54.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "FormShowBorrowInfo.cs",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormShowBorrowInfo.cs",
+              "RelativeDocumentMoniker": "FormShowBorrowInfo.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormShowBorrowInfo.cs",
+              "RelativeToolTip": "FormShowBorrowInfo.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAtwG0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-11T08:12:40.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\service\\UserService.cs",
+              "RelativeDocumentMoniker": "service\\UserService.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\service\\UserService.cs",
+              "RelativeToolTip": "service\\UserService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAADgvxsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T01:58:16.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "AllForms.cs",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\AllForms.cs",
+              "RelativeDocumentMoniker": "AllForms.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\AllForms.cs",
+              "RelativeToolTip": "AllForms.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwCwAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T09:13:28.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "FormShowCommet.cs",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormShowCommet.cs",
+              "RelativeDocumentMoniker": "FormShowCommet.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormShowCommet.cs",
+              "RelativeToolTip": "FormShowCommet.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAADgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T08:03:05.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "FormFeedBack.cs",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormFeedBack.cs",
+              "RelativeDocumentMoniker": "FormFeedBack.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormFeedBack.cs",
+              "RelativeToolTip": "FormFeedBack.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAuwDMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T09:41:46.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "FeedBack.cs",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\entity\\FeedBack.cs",
+              "RelativeDocumentMoniker": "entity\\FeedBack.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\entity\\FeedBack.cs",
+              "RelativeToolTip": "entity\\FeedBack.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T09:52:15.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "FormShowUserComment.cs",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormShowUserComment.cs",
+              "RelativeDocumentMoniker": "FormShowUserComment.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormShowUserComment.cs",
+              "RelativeToolTip": "FormShowUserComment.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAuwJcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T09:03:59.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "CommentDao.cs",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\Dao\\CommentDao.cs",
+              "RelativeDocumentMoniker": "Dao\\CommentDao.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\Dao\\CommentDao.cs",
+              "RelativeToolTip": "Dao\\CommentDao.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAADgv4AAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T02:16:35.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T06:56:47.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "BorrowInfoService.cs",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\service\\BorrowInfoService.cs",
+              "RelativeDocumentMoniker": "service\\BorrowInfoService.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\service\\BorrowInfoService.cs",
+              "RelativeToolTip": "service\\BorrowInfoService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAmwCUAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-11T02:31:56.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "FormComment.cs",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormComment.cs",
+              "RelativeDocumentMoniker": "FormComment.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormComment.cs",
+              "RelativeToolTip": "FormComment.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAuwIkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T01:55:32.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "BookDao.cs",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\Dao\\BookDao.cs",
+              "RelativeDocumentMoniker": "Dao\\BookDao.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\Dao\\BookDao.cs",
+              "RelativeToolTip": "Dao\\BookDao.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAD4v0IAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T10:17:06.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "BookService.cs",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\service\\BookService.cs",
+              "RelativeDocumentMoniker": "service\\BookService.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\service\\BookService.cs",
+              "RelativeToolTip": "service\\BookService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAhwBkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T10:17:19.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "AdminDao.cs",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\Dao\\AdminDao.cs",
+              "RelativeDocumentMoniker": "Dao\\AdminDao.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\Dao\\AdminDao.cs",
+              "RelativeToolTip": "Dao\\AdminDao.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwCEAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T03:35:54.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "BorrowInfoDao.cs",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\Dao\\BorrowInfoDao.cs",
+              "RelativeDocumentMoniker": "Dao\\BorrowInfoDao.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\Dao\\BorrowInfoDao.cs",
+              "RelativeToolTip": "Dao\\BorrowInfoDao.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAkwDkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-11T02:31:32.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Comment.cs",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\entity\\Comment.cs",
+              "RelativeDocumentMoniker": "entity\\Comment.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\entity\\Comment.cs",
+              "RelativeToolTip": "entity\\Comment.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAowCIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T02:12:04.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "FormUserInfoManage.cs",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormUserInfoManage.cs",
+              "RelativeDocumentMoniker": "FormUserInfoManage.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormUserInfoManage.cs",
+              "RelativeToolTip": "FormUserInfoManage.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAApwGkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-11T09:04:05.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\entity\\Book.cs",
+              "RelativeDocumentMoniker": "entity\\Book.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\entity\\Book.cs",
+              "RelativeToolTip": "entity\\Book.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T03:02:08.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "BorrowInfo.cs",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\entity\\BorrowInfo.cs",
+              "RelativeDocumentMoniker": "entity\\BorrowInfo.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\entity\\BorrowInfo.cs",
+              "RelativeToolTip": "entity\\BorrowInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-11T02:32:06.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "FormBorrowBook.cs",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormBorrowBook.cs",
+              "RelativeDocumentMoniker": "FormBorrowBook.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormBorrowBook.cs",
+              "RelativeToolTip": "FormBorrowBook.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAqwJoAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T07:48:42.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "FormBookManage.resx",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormBookManage.resx",
+              "RelativeDocumentMoniker": "FormBookManage.resx",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormBookManage.resx",
+              "RelativeToolTip": "FormBookManage.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-07-10T02:24:13.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "FormModifyAdminPwd.cs",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormModifyAdminPwd.cs",
+              "RelativeDocumentMoniker": "FormModifyAdminPwd.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormModifyAdminPwd.cs",
+              "RelativeToolTip": "FormModifyAdminPwd.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAADkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T08:46:01.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\entity\\Admin.cs",
+              "RelativeDocumentMoniker": "entity\\Admin.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\entity\\Admin.cs",
+              "RelativeToolTip": "entity\\Admin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T03:36:23.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "FormResiger.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormResiger.Designer.cs",
+              "RelativeDocumentMoniker": "FormResiger.Designer.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\FormResiger.Designer.cs",
+              "RelativeToolTip": "FormResiger.Designer.cs",
+              "ViewState": "AgIAAIcAAAAAAAAAAAAEwI4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T08:34:21.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\Form1.Designer.cs",
+              "RelativeToolTip": "Form1.Designer.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAEwJoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T03:21:23.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "Form1.resx",
+              "DocumentMoniker": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\Form1.resx",
+              "RelativeDocumentMoniker": "Form1.resx",
+              "ToolTip": "C:\\Users\\lyc22\\Desktop\\\u56FE\u4E66\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\Form1.resx",
+              "RelativeToolTip": "Form1.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-07-08T06:36:55.548Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

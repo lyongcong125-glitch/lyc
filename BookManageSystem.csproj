@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{DF8B62E8-868F-43AA-802D-93F32C630AE8}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>BookManageSystem</RootNamespace>
+    <AssemblyName>BookManageSystem</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="MySql.Data, Version=8.0.33.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\实习work\2025_07_07_MySql.Data\MySql.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="MySql.Web">
+      <HintPath>..\..\实习work\2025_07_07_MySql.Data\MySql.Web.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=6.0.3.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.Runtime.CompilerServices.Unsafe.6.1.2\lib\net462\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AllForms.cs" />
+    <Compile Include="Dao\AdminDao.cs" />
+    <Compile Include="Dao\BookDao.cs" />
+    <Compile Include="Dao\BorrowInfoDao.cs" />
+    <Compile Include="Dao\CommentDao.cs" />
+    <Compile Include="Dao\FeedBackDao.cs" />
+    <Compile Include="Dao\UserDao.cs" />
+    <Compile Include="entity\Admin.cs" />
+    <Compile Include="entity\Book.cs" />
+    <Compile Include="entity\BorrowInfo.cs" />
+    <Compile Include="entity\Comment.cs" />
+    <Compile Include="entity\FeedBack.cs" />
+    <Compile Include="entity\User.cs" />
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormAddBook.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormAddBook.Designer.cs">
+      <DependentUpon>FormAddBook.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormBookManage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormBookManage.Designer.cs">
+      <DependentUpon>FormBookManage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormBorrowBook.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormBorrowBook.Designer.cs">
+      <DependentUpon>FormBorrowBook.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormComment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormComment.Designer.cs">
+      <DependentUpon>FormComment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormFeedBack.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormFeedBack.Designer.cs">
+      <DependentUpon>FormFeedBack.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormLogin2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormLogin2.Designer.cs">
+      <DependentUpon>FormLogin2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formmanager.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formmanager.Designer.cs">
+      <DependentUpon>Formmanager.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormModifyAdminPwd.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormModifyAdminPwd.Designer.cs">
+      <DependentUpon>FormModifyAdminPwd.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormModifyUserPwd.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormModifyUserPwd.Designer.cs">
+      <DependentUpon>FormModifyUserPwd.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormResiger.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormResiger.Designer.cs">
+      <DependentUpon>FormResiger.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormShowBorrowInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormShowBorrowInfo.Designer.cs">
+      <DependentUpon>FormShowBorrowInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormShowCommet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormShowCommet.Designer.cs">
+      <DependentUpon>FormShowCommet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormShowFeedBack.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormShowFeedBack.Designer.cs">
+      <DependentUpon>FormShowFeedBack.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormShowUserComment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormShowUserComment.Designer.cs">
+      <DependentUpon>FormShowUserComment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormUser.Designer.cs">
+      <DependentUpon>FormUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormUserInfoManage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormUserInfoManage.Designer.cs">
+      <DependentUpon>FormUserInfoManage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GlobalData.cs" />
+    <Compile Include="MySqlHelper.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="service\AdminService.cs" />
+    <Compile Include="service\BookService.cs" />
+    <Compile Include="service\BorrowInfoService.cs" />
+    <Compile Include="service\CommentService.cs" />
+    <Compile Include="service\FeedBackService.cs" />
+    <Compile Include="service\UserService.cs" />
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormAddBook.resx">
+      <DependentUpon>FormAddBook.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormBookManage.resx">
+      <DependentUpon>FormBookManage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormBorrowBook.resx">
+      <DependentUpon>FormBorrowBook.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormComment.resx">
+      <DependentUpon>FormComment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormFeedBack.resx">
+      <DependentUpon>FormFeedBack.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormLogin2.resx">
+      <DependentUpon>FormLogin2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formmanager.resx">
+      <DependentUpon>Formmanager.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormModifyAdminPwd.resx">
+      <DependentUpon>FormModifyAdminPwd.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormModifyUserPwd.resx">
+      <DependentUpon>FormModifyUserPwd.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormResiger.resx">
+      <DependentUpon>FormResiger.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormShowBorrowInfo.resx">
+      <DependentUpon>FormShowBorrowInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormShowCommet.resx">
+      <DependentUpon>FormShowCommet.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormShowFeedBack.resx">
+      <DependentUpon>FormShowFeedBack.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormShowUserComment.resx">
+      <DependentUpon>FormShowUserComment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormUser.resx">
+      <DependentUpon>FormUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormUserInfoManage.resx">
+      <DependentUpon>FormUserInfoManage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Images\1.jpg" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
